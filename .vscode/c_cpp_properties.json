@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "ESP-IDF",
+            "includePath": [
+                "${env:IDF_PATH}/components/**",
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/main/**",
+                "${workspaceFolder}/c6-ota-flasher/**",
+                "${env:IDF_TOOLS_PATH}/tools/xtensa-esp32-elf/esp-*/xtensa-esp32-elf/include/**",
+                "${env:IDF_TOOLS_PATH}/tools/xtensa-esp32-elf/esp-*/xtensa-esp32-elf/lib/gcc/xtensa-esp32-elf/*/include/**"
+            ],
+            "defines": [
+                "__ets__",
+                "ESP_PLATFORM",
+                "IDF_VER=\"5.4.0\"",
+                "ESP_IDF_TARGET_ESP32P4",
+                "CONFIG_IDF_TARGET_ESP32P4=1"
+            ],
+            "compilerPath": "${env:IDF_TOOLS_PATH}/tools/xtensa-esp32-elf/esp-*/xtensa-esp32-elf/bin/xtensa-esp32-elf-gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-x86"
+        }
+    ],
+    "version": 4
+}
